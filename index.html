@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>버스 노선 찾기</title>
+
+    <!-- CSS 파일 연결 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- 웹사이트 제목 -->
+        <header>
+            <div class="logo">🚌</div>
+            <h1>버스 노선 찾기</h1>
+            <p>출발지와 도착지를 입력하고 버스를 찾아보세요!</p>
+        </header>
+
+        <!-- 검색 영역 -->
+        <main class="search-box">
+
+            <h2>어디로 이동하시나요?</h2>
+
+            <!-- 출발지 입력 -->
+            <div class="input-group">
+                <label for="start">출발지</label>
+                <input
+                    type="text"
+                    id="start"
+                    placeholder="예: 진주시외버스터미널"
+                    autocomplete="off"
+                >
+            </div>
+
+            <!-- 도착지 입력 -->
+            <div class="input-group">
+                <label for="end">도착지</label>
+                <input
+                    type="text"
+                    id="end"
+                    placeholder="예: 경상국립대학교"
+                    autocomplete="off"
+                >
+            </div>
+
+            <!-- 검색 버튼 -->
+            <button id="searchBtn">버스 노선 검색하기</button>
+
+            <!-- 검색 결과 표시 -->
+            <section id="result" class="result">
+                <p>출발지와 도착지를 입력해 주세요.</p>
+            </section>
+
+        </main>
+
+        <!-- 예시 안내 -->
+        <footer>
+            <p>※ 현재 예시 노선으로 작동하는 체험용 웹사이트입니다.</p>
+            <p>실제 버스 운행 정보와는 다를 수 있습니다.</p>
+        </footer>
+
+    </div>
+
+    <!-- JavaScript 파일 연결 -->
+    <script src="script.js"></script>
+
+</body>
+</html>
